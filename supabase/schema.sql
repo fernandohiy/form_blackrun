@@ -139,6 +139,9 @@ grant execute on function public.submit_response(text, text, jsonb, jsonb) to an
 grant execute on function public.check_email(text, text) to anon, authenticated;
 grant execute on function public.set_allowlist(text, text[]) to authenticated;
 grant execute on function public.is_admin() to authenticated;
+-- O Supabase concede EXECUTE ao anon por padrão: funções de admin ficam só para usuários logados
+revoke execute on function public.is_admin() from anon;
+revoke execute on function public.set_allowlist(text, text[]) from anon;
 
 -- 4) Formulários iniciais (estrutura do documento da pesquisa) -----------
 insert into public.forms (id, schema) values
