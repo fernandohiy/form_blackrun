@@ -1,0 +1,12 @@
+{
+  "name": "blackrun-pesquisa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pesquisa pós-campanha Black Run (B4You): formulários de Creators e Produtores, painel admin, resumo e exportação Excel.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx --yes serve site -l 5173"
+  },
+  "engines": { "node": ">=18" }
+}
